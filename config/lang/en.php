@@ -1,0 +1,117 @@
+<?php
+// config/lang/en.php
+
+return [
+    // General
+    'app_name'          => 'GradeManager',
+    'welcome'           => 'Welcome',
+    'dashboard'         => 'Dashboard',
+    'logout'            => 'Logout',
+    'save'              => 'Save',
+    'cancel'            => 'Cancel',
+    'delete'            => 'Delete',
+    'edit'              => 'Edit',
+    'view'              => 'View',
+    'search'            => 'Search',
+    'filter'            => 'Filter',
+    'export'            => 'Export',
+    'actions'           => 'Actions',
+    'confirm_delete'    => 'Are you sure you want to delete this?',
+    'no_records'        => 'No records found.',
+    'loading'           => 'Loading...',
+    'success'           => 'Success',
+    'error'             => 'Error',
+    'warning'           => 'Warning',
+    'required_field'    => 'This field is required.',
+
+    // Auth
+    'login'             => 'Login',
+    'login_title'       => 'Sign in to your account',
+    'email'             => 'Email Address',
+    'password'          => 'Password',
+    'remember_me'       => 'Remember me',
+    'forgot_password'   => 'Forgot password?',
+    'invalid_credentials' => 'Invalid email or password.',
+    'account_inactive'  => 'Your account has been deactivated. Contact the school administrator.',
+    'session_expired'   => 'Your session has expired. Please log in again.',
+    'unauthorized'      => 'You are not authorized to access this page.',
+    'login_required'    => 'Please log in to continue.',
+
+    // Roles
+    'teacher'           => 'Teacher',
+    'principal'         => 'Principal',
+    'student'           => 'Student',
+    'parent'            => 'Parent',
+
+    // Navigation
+    'nav_dashboard'     => 'Dashboard',
+    'nav_assignments'   => 'Assignments',
+    'nav_grades'        => 'Grades',
+    'nav_students'      => 'Students',
+    'nav_classes'       => 'Classes',
+    'nav_subjects'      => 'Subjects',
+    'nav_reports'       => 'Reports',
+    'nav_notifications' => 'Notifications',
+    'nav_profile'       => 'My Profile',
+    'nav_settings'      => 'Settings',
+    'nav_users'         => 'User Management',
+
+    // Grades
+    'grade'             => 'Grade',
+    'score'             => 'Score',
+    'max_score'         => 'Max Score',
+    'passing_score'     => 'Passing Score',
+    'gpa'               => 'GPA',
+    'status_pass'       => 'Pass',
+    'status_fail'       => 'Fail',
+    'feedback'          => 'Feedback',
+    'grade_a'           => 'Excellent',
+    'grade_b'           => 'Good',
+    'grade_c'           => 'Average',
+    'grade_d'           => 'Below Average',
+    'grade_f'           => 'Failing',
+
+    // Assignments
+    'assignment'        => 'Assignment',
+    'assignments'       => 'Assignments',
+    'title'             => 'Title',
+    'description'       => 'Description',
+    'due_date'          => 'Due Date',
+    'weight'            => 'Weight',
+    'submission'        => 'Submission',
+    'submitted'         => 'Submitted',
+    'not_submitted'     => 'Not Submitted',
+    'submit_assignment' => 'Submit Assignment',
+    'download_brief'    => 'Download Brief',
+
+    // Reports
+    'academic_progress'  => 'Academic Progress',
+    'semester_report'    => 'Semester Report',
+    'performance_chart'  => 'Performance Chart',
+    'overall_gpa'        => 'Overall GPA',
+    'class_average'      => 'Class Average',
+    'highest_score'      => 'Highest Score',
+    'lowest_score'       => 'Lowest Score',
+
+    // Notifications
+    'notification'      => 'Notification',
+    'notifications'     => 'Notifications',
+    'mark_read'         => 'Mark as read',
+    'mark_all_read'     => 'Mark all as read',
+    'no_notifications'  => 'No new notifications.',
+    'new_grade_posted'  => 'A new grade has been posted.',
+    'assignment_due'    => 'An assignment is due soon.',
+
+    // Profile
+    'full_name'         => 'Full Name',
+    'phone'             => 'Phone Number',
+    'language'          => 'Language',
+    'dark_mode'         => 'Dark Mode',
+    'change_password'   => 'Change Password',
+    'current_password'  => 'Current Password',
+    'new_password'      => 'New Password',
+    'confirm_password'  => 'Confirm New Password',
+    'passwords_mismatch'=> 'Passwords do not match.',
+    'profile_updated'   => 'Profile updated successfully.',
+    'password_updated'  => 'Password updated successfully.',
+];

@@ -1,0 +1,117 @@
+<?php
+// config/lang/ar.php
+
+return [
+    // General
+    'app_name'          => 'مدير الدرجات',
+    'welcome'           => 'مرحباً',
+    'dashboard'         => 'لوحة التحكم',
+    'logout'            => 'تسجيل الخروج',
+    'save'              => 'حفظ',
+    'cancel'            => 'إلغاء',
+    'delete'            => 'حذف',
+    'edit'              => 'تعديل',
+    'view'              => 'عرض',
+    'search'            => 'بحث',
+    'filter'            => 'تصفية',
+    'export'            => 'تصدير',
+    'actions'           => 'الإجراءات',
+    'confirm_delete'    => 'هل أنت متأكد من الحذف؟',
+    'no_records'        => 'لا توجد سجلات.',
+    'loading'           => 'جارٍ التحميل...',
+    'success'           => 'نجاح',
+    'error'             => 'خطأ',
+    'warning'           => 'تحذير',
+    'required_field'    => 'هذا الحقل مطلوب.',
+
+    // Auth
+    'login'             => 'تسجيل الدخول',
+    'login_title'       => 'سجّل الدخول إلى حسابك',
+    'email'             => 'البريد الإلكتروني',
+    'password'          => 'كلمة المرور',
+    'remember_me'       => 'تذكرني',
+    'forgot_password'   => 'نسيت كلمة المرور؟',
+    'invalid_credentials' => 'البريد الإلكتروني أو كلمة المرور غير صحيحة.',
+    'account_inactive'  => 'تم تعطيل حسابك. تواصل مع مدير المدرسة.',
+    'session_expired'   => 'انتهت جلستك. يرجى تسجيل الدخول مجدداً.',
+    'unauthorized'      => 'غير مصرح لك بالوصول إلى هذه الصفحة.',
+    'login_required'    => 'يرجى تسجيل الدخول للمتابعة.',
+
+    // Roles
+    'teacher'           => 'معلم',
+    'principal'         => 'مدير المدرسة',
+    'student'           => 'طالب',
+    'parent'            => 'ولي الأمر',
+
+    // Navigation
+    'nav_dashboard'     => 'لوحة التحكم',
+    'nav_assignments'   => 'الواجبات',
+    'nav_grades'        => 'الدرجات',
+    'nav_students'      => 'الطلاب',
+    'nav_classes'       => 'الفصول',
+    'nav_subjects'      => 'المواد',
+    'nav_reports'       => 'التقارير',
+    'nav_notifications' => 'الإشعارات',
+    'nav_profile'       => 'ملفي الشخصي',
+    'nav_settings'      => 'الإعدادات',
+    'nav_users'         => 'إدارة المستخدمين',
+
+    // Grades
+    'grade'             => 'الدرجة',
+    'score'             => 'النتيجة',
+    'max_score'         => 'أعلى درجة',
+    'passing_score'     => 'درجة النجاح',
+    'gpa'               => 'المعدل التراكمي',
+    'status_pass'       => 'ناجح',
+    'status_fail'       => 'راسب',
+    'feedback'          => 'التغذية الراجعة',
+    'grade_a'           => 'ممتاز',
+    'grade_b'           => 'جيد جداً',
+    'grade_c'           => 'جيد',
+    'grade_d'           => 'مقبول',
+    'grade_f'           => 'راسب',
+
+    // Assignments
+    'assignment'        => 'الواجب',
+    'assignments'       => 'الواجبات',
+    'title'             => 'العنوان',
+    'description'       => 'الوصف',
+    'due_date'          => 'تاريخ التسليم',
+    'weight'            => 'الوزن',
+    'submission'        => 'التسليم',
+    'submitted'         => 'تم التسليم',
+    'not_submitted'     => 'لم يُسلَّم',
+    'submit_assignment' => 'تسليم الواجب',
+    'download_brief'    => 'تحميل الملف',
+
+    // Reports
+    'academic_progress'  => 'التقدم الأكاديمي',
+    'semester_report'    => 'تقرير الفصل الدراسي',
+    'performance_chart'  => 'رسم الأداء',
+    'overall_gpa'        => 'المعدل التراكمي الكلي',
+    'class_average'      => 'متوسط الفصل',
+    'highest_score'      => 'أعلى درجة',
+    'lowest_score'       => 'أدنى درجة',
+
+    // Notifications
+    'notification'      => 'إشعار',
+    'notifications'     => 'الإشعارات',
+    'mark_read'         => 'تحديد كمقروء',
+    'mark_all_read'     => 'تحديد الكل كمقروء',
+    'no_notifications'  => 'لا توجد إشعارات جديدة.',
+    'new_grade_posted'  => 'تم رصد درجة جديدة.',
+    'assignment_due'    => 'موعد تسليم واجب قريب.',
+
+    // Profile
+    'full_name'         => 'الاسم الكامل',
+    'phone'             => 'رقم الهاتف',
+    'language'          => 'اللغة',
+    'dark_mode'         => 'الوضع الداكن',
+    'change_password'   => 'تغيير كلمة المرور',
+    'current_password'  => 'كلمة المرور الحالية',
+    'new_password'      => 'كلمة المرور الجديدة',
+    'confirm_password'  => 'تأكيد كلمة المرور',
+    'passwords_mismatch'=> 'كلمتا المرور غير متطابقتين.',
+    'profile_updated'   => 'تم تحديث الملف الشخصي بنجاح.',
+    'password_updated'  => 'تم تحديث كلمة المرور بنجاح.',
+];
